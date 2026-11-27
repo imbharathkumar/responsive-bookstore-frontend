@@ -1,3 +1,4 @@
+
 # Book Worm – Online Bookstore (Angular 20 + Tailwind CSS)
 
 A responsive, dark-themed online bookstore built from the supplied screenshots and requirements document.
@@ -55,3 +56,5 @@ src/app
 * "Cancel within 48 hrs" is measured from the time the order was placed (payment confirmed).
   Cancelling reverses gift points earned/used.
 * Payments are simulated (no gateway); the architecture's shipping and payment gateway are represented by the confirmation flow.
+# responsive-bookstore-frontend
+Responsive eCommerce bookstore frontend
